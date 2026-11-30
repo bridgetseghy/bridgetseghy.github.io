@@ -9,7 +9,7 @@ author_profile: true
 
 Seghy, Bridget. 2026. "Strategic Signaling: How Members of Congress Emphasize or Obfuscate Their Bipartisan Activity." *Legislative Studies Quarterly* 51(4). [[Download here]](/files/seghy_strategic_signaling.pdf)
 
-Seghy, Bridget. 2026. "Rhetorical Bipartisanship: Hostility in Committee Communications." Book chapter in *A Year in C-SPAN Archives*.
+Seghy, Bridget. 2026. "Rhetorical Bipartisanship: Hostility in Committee Communications." Book chapter in *A Year in C-SPAN Archives*. [[Download here]](/files/seghy_hostile_rhetoric.pdf)
 
 ## Working Papers
 
