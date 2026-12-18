@@ -9,7 +9,7 @@ author_profile: true
 
 POLI 100: Introduction to American Politics (Spring 2027)
 
-POLI 208: Parties and Elections (Summer 2026, Fall 2026)
+POLI 208: Parties and Elections (Summer 2026, Fall 2026) [[Student Evaluations]](/files/F26_evals.pdf)
 
 ## Teaching Assistant
 
